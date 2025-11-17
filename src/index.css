@@ -1,0 +1,25 @@
+/* Google Fonts fallbacks - using Archivo for Nitti Grotesk and system fonts for Adelle Sans */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cream text-near-black;
+    font-family: 'Adelle Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Nitti Grotesk', 'Archivo', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-near-black to-teal bg-clip-text text-transparent;
+  }
+}
